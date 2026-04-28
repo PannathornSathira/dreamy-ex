@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="dreamGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A1C4FD" />
+      <stop offset="100%" stop-color="#C2E9FB" />
+    </linearGradient>
+  </defs>
+  <path d="M 30 75 Q 10 75 10 55 Q 10 40 25 40 Q 30 20 50 20 Q 70 20 75 40 Q 90 40 90 55 Q 90 75 70 75 Z" fill="url(#dreamGrad)" />
+  <path d="M 75 20 Q 75 35 90 35 Q 75 35 75 50 Q 75 35 60 35 Q 75 35 75 20 Z" fill="#FFF176" />
+</svg>
